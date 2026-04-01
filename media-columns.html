@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .res {
+                text-align: center;
+            }
+
+            main {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                /* text-align: center; */
+                flex-wrap: wrap;
+                gap: 2px;
+            }
+
+            article {
+                flex: 1;
+                padding: 10px;
+                background-color: #fafafa;
+                /* border: 1px solid black; */
+            }
+
+            h2 {
+                color: #45ace3;
+            }
+
+            img {
+                width: 100%;
+            }
+
+            @media (max-width: 768px) {
+                article {
+                    width: calc(50% - 2px);
+                }
+            }
+
+            @media (max-width: 480px) {
+                article {
+                    width: 100%;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1 class="res">Responsive Media Columns</h1>
+        </header>
+        <main>
+            <article>
+                <img src="https://img.freepik.com/free-photo/beautiful_1203-2633.jpg?semt=ais_incoming&w=740&q=80" alt="image" />
+                <h2>Artical One</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+            </article>
+            <article>
+                <img src="https://img.freepik.com/free-photo/beautiful_1203-2633.jpg?semt=ais_incoming&w=740&q=80" alt="image" />
+                <h2>Artical Two</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+            </article>
+            <article>
+                <img src="https://img.freepik.com/free-photo/beautiful_1203-2633.jpg?semt=ais_incoming&w=740&q=80" alt="image" />
+                <h2>Artical Three</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+            </article>
+        </main>
+    </body>
+</html>

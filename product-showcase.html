@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            @import url("https://fonts.googleapis.com/css2?family=Alumni+Sans:ital@0;1&display=swap");
+
+            *,
+            *::before,
+            *::after {
+                box-sizing: border-box;
+                padding: 0;
+                margin: 0;
+            }
+
+            header {
+                background-color: #424242;
+                color: white;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px;
+            }
+
+            header h1 {
+                cursor: pointer;
+            }
+            nav a {
+                text-decoration: none;
+                color: white;
+            }
+
+            nav {
+                display: flex;
+                gap: 10px;
+            }
+
+            .hero {
+                width: 100%;
+                height: 300px;
+                color: white;
+                background: url("https://i.pinimg.com/736x/a7/e4/be/a7e4be9aa6ba57563e6b95f3654815a4.jpg");
+                /* background-image: url("https://img.freepik.com/free-photo/beautiful-shot-mountains-trees-covered-snow-fog_181624-17590.jpg?semt=ais_incoming&w=740&q=80"); */
+                background-size: cover;
+                background-position: center;
+                /* border: 1px solid black; */
+                background-repeat: no-repeat;
+            }
+
+            .hero h2 {
+                font-family: "Alumni Sans", sans-serif;
+                font-size: 45px;
+                color: yellowgreen;
+            }
+
+            .hero {
+            }
+
+            .info {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 50px;
+                gap: 10px;
+                background-color: rgba(0, 0, 0, 0.5);
+                width: 100%;
+                height: 100%;
+            }
+
+            .info button {
+                background-color: #5ab963;
+                border: none;
+                color: white;
+                padding: 14px;
+                border-radius: 5px;
+                font-family: "Alumni Sans", sans-serif;
+                font-weight: bold;
+                font-size: 20px;
+                width: 110px;
+                margin-top: 20px;
+                cursor: pointer;
+                transition: all 0.2s ease;
+            }
+
+            .info button:hover {
+                background-color: rgba(71, 71, 71, 0.894);
+            }
+
+            .info button:active {
+                transform: scale(0.95);
+                background-color: rgba(71, 71, 71, 0.702);
+            }
+
+            .product {
+                margin-top: 30px;
+            }
+
+            .product h2 {
+                text-align: center;
+            }
+
+            .product-grid {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px;
+                padding: 20px;
+                transition: all 0.2s ease;
+            }
+
+            .card {
+                flex: 1;
+                min-width: calc(33.3% - 20px);
+                box-shadow: 1.5px 1.5px 5px #424242;
+                border-radius: 5%;
+                /* display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center; */
+            }
+
+            .card img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 5% 5% 0 0;
+            }
+
+            .card-content {
+                padding: 15px;
+            }
+
+            .card button:hover {
+                background-color: #424242c4;
+            }
+
+            .card button:active {
+                transform: scale(0.95);
+                background-color: #424242a8;
+            }
+
+            .card button {
+                background-color: #424242;
+                border: none;
+                padding: 10px;
+                color: white;
+                border-radius: 5px;
+                margin-top: 20px;
+                cursor: pointer;
+                transition: all 0.2s ease;
+                font-weight: bolder;
+            }
+
+            .testimonial {
+                background-color: #fafafa;
+                padding: 30px;
+                display: flex;
+                flex-direction: column;
+            }
+
+            .testimonial h1 {
+                text-align: center;
+                padding: 40px;
+                /* justify-content: center; */
+                /* margin-bottom: 20px; */
+            }
+
+            .testimonial-grid {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .testimonial-card {
+                flex: 1;
+                min-width: calc(33.3% - 10px);
+                display: flex;
+                flex-direction: column;
+                /* border: 1px solid black; */
+                padding: 20px;
+                text-align: center;
+                background-color: white;
+                color: black;
+                /* margin: 10px; */
+                gap: 10px;
+                font-family: "Alumni Sans", sans-serif;
+            }
+
+            .testimonial-card p {
+                font-size: 23px;
+            }
+
+            .testimonial-card h3 {
+                font-size: 30px;
+                color: red;
+            }
+
+            footer {
+                background-color: #424242;
+                color: white;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            @media (max-width: 991px) {
+                .card {
+                    min-width: calc(50% - 20px);
+                }
+
+                .testimonial-card {
+                    min-width: calc(50% - 10px);
+                }
+            }
+
+            @media (max-width: 768px) {
+                .card {
+                    min-width: 100%;
+                }
+                .testimonial-card {
+                    min-width: 100%;
+                }
+                nav {
+                    display: none;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Tech Vision</h1>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="info">
+                    <h2>Discover Our Latest</h2>
+                    <h2>Technology Products</h2>
+                    <p>Cutting-edge devices designed to make life easier and more connected.</p>
+                    <button>Shop Now</button>
+                </div>
+            </section>
+
+            <section class="product">
+                <h2>Our Featured Products</h2>
+                <div class="product-grid">
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzqEDr4eSY45NtmB7NxfrZXlInhg1wzT5sVw&s" alt="pic" />
+                        <div class="card-content">
+                            <h3>Smart Watch Pro</h3>
+                            <p>Track Your fitness goals, receive notifications, and more with our advanced smart watch.</p>
+                            <button>Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaYtmNwOwF4MnxkQvhnq4eTU1amaBQHEWLJg&s" alt="pic" />
+                        <div class="card-content">
+                            <h3>Wireless Earbuds</h3>
+                            <p>Experience crystal-clear sound and seamless connectivity with our latest wireless earbuds.</p>
+                            <button>Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://external-preview.redd.it/gurman-apple-smart-home-hub-postponed-employees-v0-UdKVgZ0kUSFF-aKKx8hpQ9TuBcXc0AjukFakqbO9QjM.jpg?auto=webp&s=cd7413f99776f497ce5801b627e326068aaf435d" alt="pic" />
+                        <div class="card-content">
+                            <h3>Smart Home Hub</h3>
+                            <p>Control your entire home ecosystem with our intuitive smart home hub.</p>
+                            <button>Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Venice_Beach_Skatepark_(Unsplash).jpg/3840px-Venice_Beach_Skatepark_(Unsplash).jpg" alt="pic" />
+                        <div class="card-content">
+                            <h3>Smart Watch Pro</h3>
+                            <p>Track Your fitness goals, receive notifications, and more with our advanced smart watch.</p>
+                            <button>Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThn_bzLcZN5uRYalWHj2w2Bx4n2OF7UFFcRg&s" alt="pic" />
+                        <div class="card-content">
+                            <h3>4k Action Camera</h3>
+                            <p>Capture stunning 4k videos and photos with our advanced action camera.</p>
+                            <button>Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStVOB7wKrHGFqaFoheddPGGLiXl6Y50wL3ew&s" alt="pic" />
+                        <div class="card-content">
+                            <h3>Waterproof Bluetooth Speaker</h3>
+                            <p>Enjoy high-quality sound anywhere with our durable waterproof Bluetooth speaker.</p>
+                            <button>Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="testimonial">
+                <h1>What Our Customers Say</h1>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <p>"Tech Vision's products have transformed my daily routine. The smart watch keeps me on track with my fitness goals, and the wireless earbuds deliver amazing sound quality!"</p>
+                        <h3>- Sarah M.</h3>
+                        <p>Music Producer</p>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <p>"Tech Vision's products have transformed my daily routine. The smart watch keeps me on track with my fitness goals, and the wireless earbuds deliver amazing sound quality!"</p>
+                        <h3>- Jason S.</h3>
+                        <p>Software Engineer</p>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <p>"Tech Vision's products have transformed my daily routine. The smart watch keeps me on track with my fitness goals, and the wireless earbuds deliver amazing sound quality!"</p>
+                        <h3>- Ronaldo C.</h3>
+                        <p>Marketing Manager</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Tech Vision. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
